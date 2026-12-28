@@ -1,0 +1,40 @@
+======
+Simple
+======
+
+super + Return
+  alacritty
+
+---
+
+(source_file
+  (binding
+    (hotkey
+      (modifier)
+      (operator)
+      (keysym))
+    (command)))
+
+===========
+Brace chord
+===========
+
+super + {a,b} + Return
+  ; alacritty -e htop
+
+---
+
+(source_file
+  (binding
+    (hotkey
+      (modifier)
+      (operator)
+      (punctuation)
+      (keysym)
+      (punctuation)
+      (keysym)
+      (punctuation)
+      (operator)
+      (keysym))
+    (command_sync_prefix)
+    (command)))

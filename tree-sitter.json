@@ -1,0 +1,26 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "sxhkdrc",
+      "camelcase": "Sxhkdrc",
+      "scope": "source.sxhkdrc",
+      "path": ".",
+      "file-types": ["sxhkdrc"],
+      "injection-regex": "^sxhkdrc$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "sxhkdrc grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Raafat Turki"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/grammar-grove/tree-sitter-sxhkdrc"
+    }
+  }
+}
