@@ -14,7 +14,7 @@ module.exports = grammar({
 
     _definition: ($) => choice($.binding),
 
-    binding: ($) => seq($.hotkey, "\n", /\s+/, optional($.command_sync_prefix), $.command, "\n"),
+    binding: ($) => seq($.hotkey, "\n", /\s+/, optional($.command_sync_prefix), $.command, optional("\n")),
 
     hotkey: ($) => seq(repeat(seq($._hotkey, "\\\n")), $._hotkey),
     _hotkey: ($) => repeat1(choice($.modifier, $.operator, $.punctuation, $.attribute, $.delimiter, $.keysym, $.range)),

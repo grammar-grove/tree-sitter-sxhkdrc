@@ -1,0 +1,15 @@
+==========================
+Binding without final newline
+==========================
+
+super + Return
+  alacritty
+---
+
+(source_file
+  (binding
+    (hotkey
+      (modifier)
+      (operator)
+      (keysym))
+    (command)))
